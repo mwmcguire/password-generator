@@ -35,4 +35,4 @@ function generateRandomPassword() {
     pwTwoEl.textContent = generatePassword()
 }
 
-pwBtnEl.addEventListener("click", generateRandomPassword);
+pwBtnEl.addEventListener("click", generateRandomPassword)
